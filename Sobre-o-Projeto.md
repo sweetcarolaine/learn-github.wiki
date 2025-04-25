@@ -1,0 +1,1 @@
+>Esta wiki documenta as atividades realizadas durante o módulo de colaboração no GitHub, como issues, pull requests e discussions.
